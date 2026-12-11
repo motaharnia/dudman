@@ -1,0 +1,26 @@
+# Family projects and local recovery files
+*.dudman.json
+*.risheh.json
+recovery.json
+
+# Track test source, excluding generated profiles, sample data and screenshots.
+/tests/*
+!/tests/*/
+/tests/*/*
+!/tests/*/*.cs
+!/tests/*/*.py
+
+# Only published portable builds belong in output.
+/output/*
+!/output/*/
+/output/*/*
+!/output/*/DUDMAN.exe
+!/output/1.0.0/DUDMAN.html
+
+.vs/
+bin/
+obj/
+__pycache__/
+*.user
+*.tmp
+Thumbs.db
